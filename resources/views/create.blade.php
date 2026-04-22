@@ -46,7 +46,7 @@
             <button class="btn btn-primary" type="submit" value="add">Submit</button>
             <button class="btn btn-danger" type="reset" value="clear">Clear</button>
     
-        </form>a
+        </form>
     </div>
 </body>
 </html>
